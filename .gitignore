@@ -1,0 +1,14 @@
+__pycache__/
+*.py[cod]
+.venv/
+.env
+.DS_Store
+~$*
+/results/
+/figures/
+/catboost_info/
+/evidence/
+*.log
+/data/Farm-scale_Biodigester_published.xlsx
+/Farm-scale Biodigester 2024_Performance.xlsx
+/data/Farm-scale Biodigester 2024_Performance.xlsx

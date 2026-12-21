@@ -1,0 +1,9 @@
+﻿version,feature,n,amplitude_mL_d
+validation_predefined,biogas_roll7,416,314.63739853804407
+validation_predefined,daily_mean_air_temp_lag1,420,52.45897237432728
+validation_predefined,biogas_roll3,420,70.51349116256384
+validation_predefined,daily_vpd_lag1,420,23.246620455591312
+posthoc_evaluation_selected,biogas_roll7,416,314.6373985380442
+posthoc_evaluation_selected,biogas_roll3,420,70.51349116256388
+posthoc_evaluation_selected,daily_mean_air_temp_lag1,420,52.4589723743273
+posthoc_evaluation_selected,biogas_lag2,416,41.81969035272841
